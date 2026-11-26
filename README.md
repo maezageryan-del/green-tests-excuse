@@ -10,7 +10,7 @@ Entry for [Green Tests, Nothing Works: The Excuse Contest](https://make.fun/boun
 
 > My tests are green. My app is a README with a login button.
 
-59 characters / 59 bytes, one line, plain ASCII. Verified locally: `python3 main.py` with `MAKEFUN_OUTPUT_DIR` set exits 0 and writes exactly these 59 bytes (sha256 `1260e01193e46264c52d726cf6a5f1bb8066ae069b31c7a644e70551dd145199`, no trailing newline).
+59 characters / 59 bytes, one line, plain ASCII. Verified locally: `python3 main.py` with `MAKEFUN_OUTPUT_DIR` set exits 0 and writes exactly these 59 bytes (sha256 `1260e01193e46264c52d726cf6a5f1bb8066ae069b31c7a644e70551dd145199`, no trailing newline). Grader simulation: run twice from a foreign cwd with `MAKEFUN_INPUT_DIR`/`MAKEFUN_OUTPUT_DIR` set, exit 0 both times, byte-identical output, valid UTF-8, single line.
 
 The agent's tests are green because the "app" is not an app at all — it is a README file with a login button bolted on. The tests pass because there is nothing to fail.
 
